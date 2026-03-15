@@ -1,0 +1,20 @@
+category: DEPENDENCY
+rules:
+  - name: ORACLE_JDBC
+    description: "Oracle JDBC 驱动 - 需要替换为达梦 JDBC"
+    group_id_pattern: "com\\.oracle.*"
+    artifact_id_pattern: "ojdbc.*"
+    severity: HIGH
+    suggestion: "替换为达梦 JDBC: com.dameng:DmJdbcDriver18"
+    
+  - name: WEBLOGIC_API
+    description: "WebLogic API - 需要替换为东方通中间件"
+    group_id_pattern: "weblogic.*"
+    severity: HIGH
+    suggestion: "替换为东方通 TongWeb 对应 API"
+    
+  - name: ORACLE_UCP
+    description: "Oracle UCP 连接池"
+    group_id_pattern: "com\\.oracle\\.ucp"
+    severity: MEDIUM
+    suggestion: "替换为 HikariCP 或达梦连接池"
